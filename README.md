@@ -20,4 +20,6 @@ The initial compiler partitions indexed triangles into bounded clusters, preserv
 4. GPU-driven culling and indirect draw.
 5. Compressed page streaming with resident fallback.
 
-See [architecture](docs/architecture.md) for acceptance gates and constraints. No licence for original project code has yet been selected; no third-party code or assets are vendored.
+The CPU LOD reference validates a supplied tree and selects a complete root-to-leaf cut using an approximate projected error. It does not generate simplified meshes or prove seam correctness.
+
+See the [product requirements](docs/PRD.md), [agent instructions](AGENTS.md) and [architecture](docs/architecture.md) for acceptance gates and constraints. No licence for original project code has yet been selected; no third-party code or assets are vendored.
