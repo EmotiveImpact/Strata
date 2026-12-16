@@ -6,6 +6,7 @@
 #include <limits>
 #include <stdexcept>
 #include <vector>
+#include <utility>
 
 namespace strata {
 using Index = std::uint32_t;
