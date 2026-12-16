@@ -5,3 +5,8 @@ add_executable(strata_tests tests/cluster_tests.cpp)
 target_include_directories(strata_tests PRIVATE compiler/include)
 target_compile_features(strata_tests PRIVATE cxx_std_17)
 add_test(NAME cluster_reference COMMAND strata_tests)
+
+add_executable(strata_lod_tests tests/lod_tests.cpp)
+target_include_directories(strata_lod_tests PRIVATE compiler/include)
+target_compile_features(strata_lod_tests PRIVATE cxx_std_17)
+add_test(NAME lod_reference COMMAND strata_lod_tests)
